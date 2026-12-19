@@ -1,0 +1,27 @@
+﻿# 环境变量
+.env
+.env.*
+
+# Python 虚拟环境和缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# 编辑器配置
+.idea/
+
+# 前端依赖和构建产物
+node_modules/
+dist/
+build/
+
+# 本地数据
+data/
+
+# Local-only Milvus credentials, generated files and logs
+/deploy/milvus/user.yaml
+*.tsbuildinfo
+*.log
+.ipynb_checkpoints/

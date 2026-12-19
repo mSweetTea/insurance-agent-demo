@@ -1,0 +1,16 @@
+﻿# 环境变量，可能包含密码或 API 密钥
+.env
+.env.*
+
+# Python 虚拟环境和缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# PyCharm 项目配置
+.idea/
+
+# 暂时不上传本地数据
+data/
