@@ -2,6 +2,37 @@
 
 基于 LangGraph、FastAPI 和 React 的保险咨询项目。项目结合保险产品数据与条款知识库，探索如何通过对话介绍产品、检索条款，并辅助生成保险方案。
 
+## 项目截图
+
+### 保险产品展示
+
+![安心保保险产品展示与险种筛选](docs/screenshots/products-top.png)
+
+### 智能顾问推荐
+
+![智能顾问根据用户需求筛选并推荐产品](docs/screenshots/advisor-recommendation.png)
+
+### 条款问答与引用
+
+![保险条款问答及对应的条款引用来源](docs/screenshots/clause-citations.png)
+
+### 方案确认
+
+![用户确认保险方案后再保存](docs/screenshots/plan-confirmation.png)
+
+<details>
+<summary>更多界面截图</summary>
+
+![保险产品列表中的更多产品](docs/screenshots/products-more.png)
+
+![用户注册界面](docs/screenshots/register.png)
+
+![用户登录界面](docs/screenshots/login.png)
+
+![保险方案保存结果](docs/screenshots/plan-saved.png)
+
+</details>
+
 ## 功能
 
 - **用户账号**：注册后自动登录，支持用户名或邮箱加密码登录、刷新恢复登录状态和退出。聊天记录与保险方案按当前账号隔离。
